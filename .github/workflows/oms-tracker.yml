@@ -2,7 +2,7 @@ name: OMS Tracker Daily
 
 on:
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '0 17 * * *'
   workflow_dispatch:
 
 jobs:
