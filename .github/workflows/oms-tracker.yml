@@ -31,7 +31,7 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python oms_tracker.py
+        run: python oms_tracker.py --test-email
 
       - name: Commit updated notified.json
         uses: stefanzweifel/git-auto-commit-action@v7
